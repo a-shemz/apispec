@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propolis MS Search Tool</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <header>
+    <h1>Propolis Mass Spectrometry Search Tool</h1>
+    <p>Identify proteins and compounds in bee propolis by mass number, peptide peak list, or spectrum file.</p>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <div class="tabs">
+        <button class="tab active" data-tab="mass">Single Mass</button>
+        <button class="tab" data-tab="pmf">Peak List (PMF)</button>
+        <button class="tab" data-tab="spectrum">Upload Spectrum</button>
+      </div>
+
+      <div class="tab-content active" id="tab-mass">
+        <label>
+          Mass (Da)
+          <input type="number" id="mass-input" step="0.1" placeholder="e.g. 14383.5">
+        </label>
+      </div>
+
+      <div class="tab-content" id="tab-pmf">
+        <p class="hint">Enter multiple peptide masses from MALDI-TOF (one per row).</p>
+        <div id="peak-rows">
+          <div class="peak-row">
+            <input type="number" class="peak-mass" step="0.1" placeholder="Mass (Da)">
+            <input type="number" class="peak-intensity" step="0.1" placeholder="Intensity" value="100">
+            <button type="button" class="remove-row" aria-label="Remove row">&times;</button>
+          </div>
+        </div>
+        <button type="button" id="add-peak-row">+ Add peak</button>
+        <label class="optional-mass">
+          Optional parent protein mass (Da)
+          <input type="number" id="pmf-parent-mass" step="0.1" placeholder="Leave blank to infer from peaks">
+        </label>
+      </div>
+
+      <div class="tab-content" id="tab-spectrum">
+        <p class="hint">Supported: .mgf, .mzML, .mzXML, .txt, .csv</p>
+        <p class="hint warning">Unsupported: .t2d, .raw, .wiff — convert with <a href="https://proteowizard.sourceforge.io" target="_blank" rel="noopener">ProteoWizard msconvert</a></p>
+        <input type="file" id="spectrum-file" accept=".mgf,.mzml,.mzxml,.txt,.csv">
+      </div>
+
+      <div class="shared-options">
+        <label>
+          Tolerance (Da)
+          <input type="range" id="tolerance-slider" min="0.1" max="500" step="0.1" value="50">
+          <span id="tolerance-value">50.0</span>
+        </label>
+
+        <fieldset>
+          <legend>Organisms</legend>
+          <label><input type="checkbox" class="organism" value="7460" checked> Honeybee (Apis mellifera)</label>
+          <label><input type="checkbox" class="organism" value="3694" checked> Poplar (Populus trichocarpa)</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Search type</legend>
+          <label><input type="checkbox" id="search-proteins" checked> Proteins</label>
+          <label><input type="checkbox" id="search-compounds" checked> Small molecules</label>
+        </fieldset>
+
+        <details class="fragments-panel">
+          <summary>Manual fragment entry (optional, for MS/MS scoring)</summary>
+          <div id="fragment-rows">
+            <div class="fragment-row">
+              <input type="number" class="frag-mass" step="0.1" placeholder="Fragment mass">
+              <input type="number" class="frag-intensity" step="0.1" placeholder="Intensity" value="100">
+              <button type="button" class="remove-frag" aria-label="Remove">&times;</button>
+            </div>
+          </div>
+          <button type="button" id="add-fragment-row">+ Add fragment</button>
+        </details>
+
+        <button type="button" id="search-btn" class="primary">Search</button>
+      </div>
+
+      <div id="error-message" class="message error hidden"></div>
+      <div id="warning-message" class="message warning hidden"></div>
+    </section>
+
+    <section id="results-section" class="hidden">
+      <div class="results-header">
+        <h2 id="results-summary"></h2>
+        <button type="button" id="export-csv">Export CSV</button>
+      </div>
+      <div id="results-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data sources: UniProt, local propolis metabolites, GNPS. Reference: Shahali et al. 2024 / PXD039653.</p>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

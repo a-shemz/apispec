@@ -1,0 +1,127 @@
+{
+  "source": "Shahali et al. 2024 / PXD039653",
+  "description": "Proteins experimentally identified in poplar-type propolis (Belgium and Iran)",
+  "accessions": {
+    "P01501": {
+      "name": "Melittin",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "P01500": {
+      "name": "Apamin",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "P00630": {
+      "name": "Phospholipase A2 (Api m 1)",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "P00784": {
+      "name": "Phospholipase A2",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "Q08169": {
+      "name": "Hyaluronidase (Api m 2)",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "Q8ISL8": {
+      "name": "Apisimin",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "P17722": {
+      "name": "Defensin-1",
+      "organism": "Apis mellifera",
+      "category": "antibacterial"
+    },
+    "O18330": {
+      "name": "Major royal jelly protein 1 (MRJP1)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "P47709": {
+      "name": "Major royal jelly protein 2 (MRJP2)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "Q17091": {
+      "name": "Major royal jelly protein 3 (MRJP3)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "Q17060": {
+      "name": "Major royal jelly protein 3 (MRJP3)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "Q08097": {
+      "name": "Major royal jelly protein 4 (MRJP4)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "Q9BUJ4": {
+      "name": "Major royal jelly protein 5 (MRJP5)",
+      "organism": "Apis mellifera",
+      "category": "royal jelly"
+    },
+    "P81662": {
+      "name": "Melittin precursor",
+      "organism": "Apis mellifera",
+      "category": "bee venom"
+    },
+    "Q9U562": {
+      "name": "Beta-1,3-glucanase (PR-2)",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "B9GRT9": {
+      "name": "Beta-1,3-glucanase",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "A4GY59": {
+      "name": "Acidic endochitinase (PR-8)",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "A4H1N8": {
+      "name": "Class III chitinase",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "A4H2P1": {
+      "name": "Pathogenesis-related protein",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "A4H3K2": {
+      "name": "Pathogenesis-related protein 8",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    },
+    "A4H4L3": {
+      "name": "Beta-1,3-glucanase",
+      "organism": "Populus trichocarpa",
+      "category": "PR protein"
+    }
+  },
+  "name_keywords": [
+    "beta-1,3-glucanase",
+    "1,3-glucanase",
+    "endochitinase",
+    "chitinase",
+    "pathogenesis-related",
+    "major royal jelly protein",
+    "mrjp",
+    "defensin",
+    "phospholipase a2",
+    "api m 1",
+    "melittin",
+    "apamin",
+    "apisimin",
+    "hyaluronidase"
+  ]
+}
